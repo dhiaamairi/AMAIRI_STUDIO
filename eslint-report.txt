@@ -1,0 +1,54 @@
+[0m[0m
+[0m[4mC:\Users\DhiaAmairi\Desktop\said peoject\src\App.tsx[24m[0m
+[0m  [2m22:40[22m  [33mwarning[39m  Compilation Skipped: `this` is not supported syntax[0m
+[0m[0m
+[0mReact Compiler does not support compiling functions that use `this`.[0m
+[0m[0m
+[0mC:\Users\DhiaAmairi\Desktop\said peoject\src\App.tsx:22:40[0m
+[0m  20 |   useEffect(() => {[0m
+[0m  21 |     // Smooth scroll for anchor links[0m
+[0m> 22 |     const handleAnchorClick = function(this: HTMLAnchorElement, e: Event) {[0m
+[0m     |                                        ^^^^^^^^^^^^^^^^^^^^^^^ `this` was used here[0m
+[0m  23 |       e.preventDefault();[0m
+[0m  24 |       const href = this.getAttribute('href');[0m
+[0m  25 |       if (href && href !== '#') {  [2mreact-hooks/unsupported-syntax[22m[0m
+[0m  [2m38:63[22m  [31merror[39m    Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4mC:\Users\DhiaAmairi\Desktop\said peoject\src\components\MenuSection.tsx[24m[0m
+[0m  [2m56:5[22m  [31merror[39m  Error: Calling setState synchronously within an effect can trigger cascading renders[0m
+[0m[0m
+[0mEffects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:[0m
+[0m* Update external systems with the latest state from React.[0m
+[0m* Subscribe for updates from some external system, calling setState in a callback function when external state changes.[0m
+[0m[0m
+[0mCalling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).[0m
+[0m[0m
+[0mC:\Users\DhiaAmairi\Desktop\said peoject\src\components\MenuSection.tsx:56:5[0m
+[0m  54 |     }[0m
+[0m  55 |[0m
+[0m> 56 |     setFilteredItems(filtered);[0m
+[0m     |     ^^^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect[0m
+[0m  57 |     setShowAll(false); // Reset when filter changes[0m
+[0m  58 |   }, [activeCategory, searchQuery, items]);[0m
+[0m  59 |  [2mreact-hooks/set-state-in-effect[22m[0m
+[0m[0m
+[0m[4mC:\Users\DhiaAmairi\Desktop\said peoject\src\components\PremiumMenuSection.tsx[24m[0m
+[0m  [2m102:7[22m  [31merror[39m  Error: Calling setState synchronously within an effect can trigger cascading renders[0m
+[0m[0m
+[0mEffects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:[0m
+[0m* Update external systems with the latest state from React.[0m
+[0m* Subscribe for updates from some external system, calling setState in a callback function when external state changes.[0m
+[0m[0m
+[0mCalling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).[0m
+[0m[0m
+[0mC:\Users\DhiaAmairi\Desktop\said peoject\src\components\PremiumMenuSection.tsx:102:7[0m
+[0m  100 |   useEffect(() => {[0m
+[0m  101 |     if (activeCategory === 'all') {[0m
+[0m> 102 |       setFilteredItems(menuItems);[0m
+[0m      |       ^^^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect[0m
+[0m  103 |     } else {[0m
+[0m  104 |       setFilteredItems(menuItems.filter(item => item.category === activeCategory));[0m
+[0m  105 |     }  [2mreact-hooks/set-state-in-effect[22m[0m
+[0m[0m
+[0m[31m[1m✖ 4 problems (3 errors, 1 warning)[22m[39m[0m
+[0m[31m[1m[22m[39m[0m

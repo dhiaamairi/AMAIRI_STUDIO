@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Digital Atelier - Home</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-on-surface": "#f0f1f2",
+                        "on-primary": "#ffffff",
+                        "primary": "#00113a",
+                        "surface-container": "#edeeef",
+                        "on-tertiary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "tertiary-container": "#282828",
+                        "primary-container": "#002366",
+                        "on-primary-fixed-variant": "#2a4386",
+                        "error-container": "#ffdad6",
+                        "surface-container-highest": "#e1e3e4",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "surface-dim": "#d9dadb",
+                        "secondary-fixed-dim": "#e9c176",
+                        "on-secondary-fixed": "#261900",
+                        "error": "#ba1a1a",
+                        "surface-container-high": "#e7e8e9",
+                        "tertiary-fixed-dim": "#c8c6c5",
+                        "tertiary-fixed": "#e4e2e1",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "on-primary-container": "#758dd5",
+                        "on-primary-fixed": "#00174a",
+                        "outline-variant": "#c5c6d2",
+                        "surface-container-lowest": "#ffffff",
+                        "background": "#f8f9fa",
+                        "surface-container-low": "#f3f4f5",
+                        "on-secondary-fixed-variant": "#5d4201",
+                        "on-surface": "#191c1d",
+                        "on-tertiary-container": "#908f8f",
+                        "surface": "#f8f9fa",
+                        "on-background": "#191c1d",
+                        "on-secondary-container": "#785a1a",
+                        "primary-fixed": "#dbe1ff",
+                        "secondary-fixed": "#ffdea5",
+                        "surface-tint": "#435b9f",
+                        "inverse-primary": "#b3c5ff",
+                        "secondary": "#775a19",
+                        "on-secondary": "#ffffff",
+                        "inverse-surface": "#2e3132",
+                        "surface-bright": "#f8f9fa",
+                        "primary-fixed-dim": "#b3c5ff",
+                        "secondary-container": "#fed488",
+                        "outline": "#757682",
+                        "on-surface-variant": "#444650",
+                        "tertiary": "#131414",
+                        "surface-variant": "#e1e3e4",
+                        "on-error-container": "#93000a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope", "sans-serif"],
+                        "body": ["Plus Jakarta Sans", "sans-serif"],
+                        "label": ["Plus Jakarta Sans", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-white/70 dark:bg-blue-950/70 backdrop-blur-xl no-border tonal-transition shadow-none flex justify-between items-center px-6 py-4 w-full">
+<button class="text-primary hover:opacity-80 transition-opacity scale-95 duration-200 focus:outline-none">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="font-headline tracking-tight text-2xl font-extrabold tracking-tighter text-primary uppercase">ATELIER</h1>
+<button class="text-primary hover:opacity-80 transition-opacity scale-95 duration-200 focus:outline-none">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</header>
+<main class="pt-24 pb-32 min-h-screen">
+<!-- Search Bar -->
+<section class="px-6 mb-8">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none" data-icon="search">search</span>
+<input class="w-full bg-surface-container-highest rounded-full py-4 pl-12 pr-6 border-0 focus:ring-0 focus:bg-surface-container-lowest focus:outline-variant focus:outline focus:outline-1 focus:outline-opacity-20 transition-colors placeholder:text-on-surface-variant font-body text-sm" placeholder="Search the collection..." type="text"/>
+</div>
+</section>
+<!-- Hero Banner -->
+<section class="px-6 mb-12">
+<div class="relative w-full h-[480px] rounded-2xl overflow-hidden bg-surface-container shadow-[0_12px_24px_-4px_rgba(25,28,29,0.06)] group">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="High fashion editorial shot of a woman in an elegant minimalist beige trench coat, soft studio lighting against a warm neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBERkXxHoR98raNGnT267uYiofCeC0WHL8y6hAFPMQTf0o1qz2TSE60NAe56cX2ykXq3ikXh93qSV-v0BT4kUPWd2AyoFS0c19siZtf-xd3sn8XLEMAUp0PtlkchBbACz0v90lrxgM2IWaLcUsfTTz4gnWdBbcn7w8mBagirMgEmkXZ81gACvWuI-S7SKoSwXOIE5tXSp40uMyaLmR2ooxR6o9xdTR0uFd3KrKwLg_vrtl7d80dvU9-Jl44LPmyWw0xzETYPvK7kEA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/20 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full">
+<span class="font-label text-[11px] uppercase tracking-[0.05em] text-secondary-container mb-3 block">Autumn/Winter Collection</span>
+<h2 class="font-headline text-[3.5rem] leading-none tracking-tight text-on-primary mb-6">Modern<br/>Classics</h2>
+<button class="bg-primary bg-gradient-to-br from-primary to-primary-container text-on-primary rounded-xl px-8 py-4 font-label text-xs font-semibold tracking-wide uppercase shadow-[0_12px_24px_-4px_rgba(25,28,29,0.15)] hover:opacity-90 transition-opacity backdrop-blur-md">Explore Editorial</button>
+</div>
+</div>
+</section>
+<!-- Top Categories -->
+<section class="mb-14">
+<div class="px-6 mb-6 flex justify-between items-end">
+<h3 class="font-headline text-2xl font-semibold text-primary">Top Categories</h3>
+</div>
+<div class="flex overflow-x-auto hide-scrollbar px-6 gap-6 pb-4">
+<div class="flex flex-col items-center gap-3 min-w-[80px]">
+<div class="w-20 h-20 rounded-full bg-surface-container-low flex items-center justify-center relative overflow-hidden group">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Close up of a premium structured leather handbag in deep navy resting on a marble surface, soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXHREEaeWc_-CmfFtelw38ERbLIMH-VV3t3dGdLkRfW07LaojsrEvn9VZKM-VaaLRJcR13CaJFXAMoEHR9We4cFYD6Ty_aRcRVY5SmK6uoCV8F-8NziDS8TLqx783-W3p4yMdbk-UGOkexYmySWYyGQOEIRR49teeaV8clkIsefGZTQcpn1Q4GkcOroL-bLANHThQ9H1NDqMFC29KzAO426_g0ZLq1Rn9qkPGGewongltLnMAu82-bWEJQz3hU3FT75xUFDApEseo"/>
+</div>
+<span class="font-body text-xs text-on-surface-variant font-medium">Bags</span>
+</div>
+<div class="flex flex-col items-center gap-3 min-w-[80px]">
+<div class="w-20 h-20 rounded-full bg-surface-container-low flex items-center justify-center relative overflow-hidden group">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Elegant classic pointed toe high heel shoes in soft taupe suede, arranged artistically against a warm beige background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC65zjYz6Rpk971bkzn2dqXMNV7QWTWGpksmHDkoFmdIkpkfhSgnhBbTR9jw7JMj74uvhFQcPay6OBkJ1wLujH4CO1Q_guPnH64gBjlrtG5wdFXd9uPQCMbmr1f49BHCHlJ2OudFgjr6zXgTvugkJPjAQjRe7VrBFP7d7XY6uBJk84S6lpq4fUDgsUOpVP1-N_WksW364BIa17igRNIbRNvyan7hA5-mb1oTW6d5ADCF__eutDRk3JSNDTMNnE2H9vz9A09xc30ayk"/>
+</div>
+<span class="font-body text-xs text-on-surface-variant font-medium">Shoes</span>
+</div>
+<div class="flex flex-col items-center gap-3 min-w-[80px]">
+<div class="w-20 h-20 rounded-full bg-surface-container-low flex items-center justify-center relative overflow-hidden group">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Minimalist gold jewelry resting on a textured linen cloth, showcasing a delicate necklace and rings, warm golden hour sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6kw46qPDKxaZzrL4eYj5dZtRzwyML9yfKavJXIIdA5Ig9whCqAnyD_eImsynwQUjGwu_CZhSV65GBAVoHtrKy4dvdbuuDH1cI0JDk_3iNHhEvns2tkk25JPF4hBcsWQax1BX9ai6bZZeFPDWYupADPjpWTmx-El7Oo3xEPc_d9wA635GyJk7ByZBm2URzvx4hKiZf4NPAlmDNfiS84Yy-5ocBLo4OTWK4CxR0b2sM1ryZoJZABlS9-lRlumNLRMO7nX3jiqBNDCY"/>
+</div>
+<span class="font-body text-xs text-on-surface-variant font-medium">Jewelry</span>
+</div>
+<div class="flex flex-col items-center gap-3 min-w-[80px]">
+<div class="w-20 h-20 rounded-full bg-surface-container-low flex items-center justify-center relative overflow-hidden group">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Crisp folded white cotton shirts stacked neatly with a minimal sophisticated aesthetic, bright soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCu2aVPSB4UX0It9S7q6wKFgH8zXPVNKvMPfKE-4cY2FRSkwgI5Owh4IsamVpTryMI1ti1JHg_zRfTXvNJ0RhU3GiWqXC_q9BU4Sxn1PH6lQx6Lm1gJu_yRtbTjQ2QyQCsDp3zZ0HRXsDmvscfC4Ox6mYkh5f8bXkNrzxF0-PvtMsR0trpufTiJbZJ6HkQauSAGBKHU_Dbrv-fzxysEaAIR8zqs4zuXtX5ff9eYtZzsNtzYpMXf69HhhLyDRMaN1uvkJKbtB1mVOak"/>
+</div>
+<span class="font-body text-xs text-on-surface-variant font-medium">Apparel</span>
+</div>
+<div class="flex flex-col items-center gap-3 min-w-[80px]">
+<div class="w-20 h-20 rounded-full bg-surface-container-low flex items-center justify-center relative overflow-hidden group">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Premium sleek perfume bottle with elegant minimalist design reflecting soft light against a dark navy background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeAGk1_4r3LPca2DDtuF2-PYymMkAS_bzIKez2_ak2hxkyjiWtjuT4ORizWnl_ponbFyzZy99i7KCPbaiMxmuQ7dSwRvggUODK5-sQynpc9WKcCeEAbA0WfWwP55kVehkqIPf7sHRJlQaeY0uF8U25ENFnuLY22PdudvRBoruY-NJNOEvL7bQbqCQRrf0ODubQZCgQxXreo2QfxbatcS83EdNDXDDZGsMRORkhENjIXJLepbssOzb5X7DHPlCnrEZtS6ECaeWw45g"/>
+</div>
+<span class="font-body text-xs text-on-surface-variant font-medium">Beauty</span>
+</div>
+</div>
+</section>
+<!-- Trending Now Horizontal Scroll -->
+<section class="mb-12">
+<div class="px-6 mb-8 flex justify-between items-end">
+<h3 class="font-headline text-2xl font-semibold text-primary">Trending Now</h3>
+<button class="font-body text-sm font-semibold text-primary border-b border-primary pb-0.5 hover:opacity-80 transition-opacity">View All</button>
+</div>
+<div class="flex overflow-x-auto hide-scrollbar pl-6 pr-6 gap-8 pb-8 snap-x snap-mandatory">
+<!-- Product Card 1 -->
+<article class="min-w-[280px] w-[280px] snap-start group cursor-pointer relative">
+<div class="w-full aspect-[3/4] bg-surface-container-low rounded-2xl overflow-hidden mb-5 relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Model wearing a luxurious oversized cashmere coat in camel color, walking confidently in soft muted natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOAfv_V1CGtF18eFJlrQGqt7NScNme4N6A6YkH58xxx84Cj7ba03lWa7sl1me7c4fQkRBoEkyToMQAUKPq0h1iBZeEvBPFPLrjct6oy2o8qDHmyZq1CeMFJBU6GOtFBdC8YoZqaYAIWhvqYUODlznI3y97c2J8F--DBelx9vy8Gs83Qkaw_TW2ZwPqiYrObinRgAmavGOy_39VncANQg--CgQw2tpxbVyyhG7b5dlKYRaTOCx8bvHC4rTehbqWyJ4rhmWWHTbhETY"/>
+<button class="absolute top-4 right-4 w-10 h-10 rounded-full bg-surface-container-lowest/80 backdrop-blur-md flex items-center justify-center text-primary shadow-sm hover:bg-white transition-colors focus:outline-none">
+<span class="material-symbols-outlined text-lg" data-icon="favorite">favorite</span>
+</button>
+</div>
+<div class="flex flex-col gap-1 px-1">
+<span class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant">Outerwear</span>
+<h4 class="font-headline text-base font-medium text-primary line-clamp-1">Camel Cashmere Wrap Coat</h4>
+<p class="font-body text-sm text-secondary font-medium mt-1">$1,250</p>
+</div>
+</article>
+<!-- Product Card 2 -->
+<article class="min-w-[280px] w-[280px] snap-start group cursor-pointer relative">
+<div class="w-full aspect-[3/4] bg-surface-container-low rounded-2xl overflow-hidden mb-5 relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Detailed shot of a sophisticated leather top-handle bag with subtle gold hardware resting on an off-white pedestal" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAveF2IFjhZAH_RCpTXCxJ4bOb2zuoR0BxNEiVVMp3e0VO3gffAvwb0k5g0N5wtOjVaajv7kCJHLclVUB9rNpTvfLu_S3iysSJCbAJCXqRKDvA_kn9igjCNTGVY1iyMFl4KG3C6pspaQFbyzp1tnzAEo5EFOQSJCgJhErK_ad19ma4n1hv8HUa9soAp92gA3XrmVPD-QMGQQfmsAKMuAtEsUBLbr4H31HGG9gb0Gvu3tLMgKVx48HErsj9WjYOTLps0ngCd46wsHoA"/>
+<button class="absolute top-4 right-4 w-10 h-10 rounded-full bg-surface-container-lowest/80 backdrop-blur-md flex items-center justify-center text-primary shadow-sm hover:bg-white transition-colors focus:outline-none">
+<span class="material-symbols-outlined text-lg" data-icon="favorite">favorite</span>
+</button>
+</div>
+<div class="flex flex-col gap-1 px-1">
+<span class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant">Accessories</span>
+<h4 class="font-headline text-base font-medium text-primary line-clamp-1">Structured Mini Tote</h4>
+<p class="font-body text-sm text-secondary font-medium mt-1">$890</p>
+</div>
+</article>
+<!-- Product Card 3 -->
+<article class="min-w-[280px] w-[280px] snap-start group cursor-pointer relative">
+<div class="w-full aspect-[3/4] bg-surface-container-low rounded-2xl overflow-hidden mb-5 relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close-up of a crisp oversized poplin shirt, highlighting the fine stitching and collar detail, clean bright lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjdNHFkiw9qPDh1BHbRw7Qoj1D9af8xJExpgl7ezulUxXg3zTdS_js-DtmS2RIajaTeqYFuncUDXdm88yhv2ecXrBRMRxwESU5TOEzBRaIRhB6n7mwwPw_xtS3jZKkSvPVzmD2bB08etqHTAoSkaWaUFnu7V0yREnHBAqPUt2idcha7HAuzFFjhB_KaSYbz6ez6e2Ra4dAPt6ClfOeJsKDt9g8p_PoI2RD7sSmwR04KYLmKW8XPXzTGbIyD3zkRvSO4aahkMbZnzc"/>
+<button class="absolute top-4 right-4 w-10 h-10 rounded-full bg-surface-container-lowest/80 backdrop-blur-md flex items-center justify-center text-primary shadow-sm hover:bg-white transition-colors focus:outline-none">
+<span class="material-symbols-outlined text-lg" data-icon="favorite">favorite</span>
+</button>
+</div>
+<div class="flex flex-col gap-1 px-1">
+<span class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant">Tops</span>
+<h4 class="font-headline text-base font-medium text-primary line-clamp-1">Oversized Poplin Shirt</h4>
+<p class="font-body text-sm text-secondary font-medium mt-1">$340</p>
+</div>
+</article>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-white/80 dark:bg-blue-950/80 backdrop-blur-2xl no-border bg-surface-container-low shadow-[0_-8px_30px_rgb(0,0,0,0.04)] rounded-t-[32px] z-50 md:hidden transition-all cubic-bezier(0.4,0,0.2,1)">
+<button class="flex flex-col items-center justify-center bg-[#fed488] text-[#785a1a] rounded-2xl px-5 py-2 focus:outline-none">
+<span class="material-symbols-outlined mb-1" data-icon="home_max" data-weight="fill" style="font-variation-settings: 'FILL' 1;">home_max</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] uppercase tracking-widest font-semibold">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:text-blue-800 dark:hover:text-blue-200 transition-colors focus:outline-none">
+<span class="material-symbols-outlined mb-1" data-icon="auto_awesome_motion">auto_awesome_motion</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] uppercase tracking-widest font-medium">Collection</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:text-blue-800 dark:hover:text-blue-200 transition-colors focus:outline-none">
+<span class="material-symbols-outlined mb-1" data-icon="shopping_cart">shopping_cart</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] uppercase tracking-widest font-medium">Cart</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:text-blue-800 dark:hover:text-blue-200 transition-colors focus:outline-none">
+<span class="material-symbols-outlined mb-1" data-icon="person">person</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] uppercase tracking-widest font-medium">Profile</span>
+</button>
+</nav>
+</body></html>

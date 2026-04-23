@@ -1,0 +1,387 @@
+@import "tailwindcss";
+
+/* ============================================
+   OBSIDIAN & LIQUID CHROME — Design System
+   ============================================ */
+
+:root {
+  /* Surface Architecture - Obsidian & Slate */
+  --surface: #000000;
+  --surface-low: #080808;
+  --surface-container: #111111;
+  --surface-high: #1a1a1a;
+  --surface-highest: #222222;
+  --surface-variant: #2a2a2a;
+
+  /* Chrome & Liquid Metal Accents */
+  --primary: #f0f0f0;         /* Bright Silver */
+  --primary-dim: #bcbcbc;     /* Dim Silver */
+  --on-primary: #000000;      
+  
+  --secondary: #dcdcdc;       /* Matte Chrome */
+  --secondary-container: #222222;
+  --on-secondary-container: #e8e8e8;
+
+  /* Iridescent Accents (Used for exotic 3D shaders and rare text effects) */
+  --holo-1: #9bbcf4;
+  --holo-2: #e0cdf1;
+  --holo-3: #fccce3;
+
+  /* Neutrals */
+  --on-surface: #ffffff;
+  --on-surface-variant: #888888;
+  --outline: #333333;
+  --outline-light: #555555;
+
+  /* Typography */
+  --font-display: 'Outfit', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* Spacing */
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px;
+  --space-5: 24px; --space-6: 32px; --space-7: 48px; --space-8: 64px;
+  --space-9: 96px; --space-10: 128px; --space-12: 192px;
+
+  /* Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Transitions */
+  --transition-base: 400ms cubic-bezier(0.25, 1, 0.5, 1);
+  --transition-slow: 700ms cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+/* ============================================
+   Reset & Base
+   ============================================ */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { 
+  scroll-behavior: smooth; 
+  font-size: 16px; 
+  background-color: var(--surface) !important; 
+  color: var(--on-surface) !important; 
+  color-scheme: dark; /* Force Dark mode scrollbars and defaults */
+}
+body { 
+  font-family: var(--font-body); 
+  overflow-x: hidden; 
+  -webkit-font-smoothing: antialiased; 
+  line-height: 1.5; 
+  background-color: var(--surface) !important;
+  width: 100vw;
+  min-height: 100vh;
+}
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+a { color: inherit; text-decoration: none; }
+button { cursor: pointer; border: none; background: none; font-family: inherit; color: inherit; }
+
+/* ============================================
+   Typography Hierarchy (Swiss Minimalist / Brutalist)
+   ============================================ */
+
+/* ============================================
+   Typography Hierarchy (Swiss Minimalist / Brutalist)
+   ============================================ */
+
+.display-xl {
+  font-family: var(--font-display);
+  font-size: clamp(2.75rem, 8vw, 7.5rem);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  line-height: 0.95;
+}
+
+.display-lg {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 5rem);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+}
+
+.display-sm {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 4vw, 3rem);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+.headline-lg {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 3vw, 3rem);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.title-lg {
+  font-family: var(--font-body);
+  font-size: clamp(1.25rem, 2vw, 1.5rem);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+.body-xl {
+  font-family: var(--font-body);
+  font-size: clamp(1.05rem, 2vw, 1.5rem);
+  font-weight: 300;
+  line-height: 1.6;
+  letter-spacing: -0.01em;
+  color: var(--on-surface-variant);
+}
+
+.body-lg {
+  font-family: var(--font-body);
+  font-size: clamp(1rem, 1.5vw, 1.125rem);
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--on-surface-variant);
+}
+
+.body-sm {
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  color: var(--on-surface-variant);
+}
+
+.label-mono {
+  font-family: 'Space Mono', monospace; /* Fallback if not loaded */
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-weight: 600;
+  color: var(--primary-dim);
+}
+
+/* ============================================
+   Utilities
+   ============================================ */
+.text-primary { color: var(--primary); }
+.text-muted { color: var(--on-surface-variant); }
+
+/* Chrome Gradient Text */
+.text-chrome {
+  background: linear-gradient(180deg, #ffffff 0%, #a0a0a0 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-iridescent {
+  background: linear-gradient(135deg, var(--holo-1), var(--holo-2), var(--holo-3), var(--holo-1));
+  background-size: 200% 200%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: holoFlow 8s linear infinite;
+}
+
+/* ============================================
+   Premium Glass & Chrome Materials
+   ============================================ */
+
+.glass-panel {
+  background: rgba(20, 20, 20, 0.4);
+  backdrop-filter: blur(24px) saturate(1.2);
+  -webkit-backdrop-filter: blur(24px) saturate(1.2);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.05);
+}
+
+.glass-nav {
+  background: rgba(8, 8, 8, 0.6);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+/* ============================================
+   Interactive Elements
+   ============================================ */
+
+.btn-chrome {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px 32px;
+  background: var(--primary);
+  color: var(--on-primary);
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 0.9rem;
+  border-radius: var(--radius-full);
+  transition: all var(--transition-base);
+  position: relative;
+  overflow: hidden;
+}
+
+@media (max-width: 768px) {
+  .btn-chrome { padding: 14px 28px; font-size: 0.85rem; }
+}
+
+.btn-chrome:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 40px rgba(255, 255, 255, 0.2);
+}
+
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 28px;
+  background: transparent;
+  color: var(--on-surface);
+  border: 1px solid var(--outline);
+  border-radius: var(--radius-full);
+  transition: all var(--transition-base);
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.btn-ghost:hover {
+  border-color: var(--primary);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 14px;
+  background: var(--surface-highest);
+  border: 1px solid var(--outline);
+  color: var(--on-surface);
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 500;
+  border-radius: var(--radius-full);
+}
+
+/* ============================================
+   Layout
+   ============================================ */
+
+.container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 var(--space-6);
+}
+
+/* ============================================
+   Three.js Canvas Context
+   ============================================ */
+
+.canvas-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.content-layer {
+  position: relative;
+  z-index: 1;
+}
+
+/* Project Card Ultra-Premium Hover */
+.project-card {
+  position: relative;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  transition: transform var(--transition-slow);
+  cursor: pointer;
+  background: var(--surface-container);
+  border: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.project-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.0);
+  transition: box-shadow var(--transition-base);
+  pointer-events: none;
+}
+
+.project-card:hover {
+  transform: translateY(-8px) scale(1.01);
+}
+
+.project-card:hover::after {
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.15);
+}
+
+/* Dynamic Ambient Backgrounds */
+.ambient-mesh {
+  position: absolute;
+  filter: blur(120px) saturate(1.5);
+  border-radius: 50%;
+  opacity: 0.15;
+  pointer-events: none;
+  mix-blend-mode: screen;
+}
+
+@keyframes holoFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes textHoloCycle {
+  0% { color: var(--primary); }
+  25% { color: var(--holo-1); }
+  50% { color: var(--holo-2); }
+  75% { color: var(--holo-3); }
+  100% { color: var(--primary); }
+}
+
+.text-color-cycle {
+  animation: textHoloCycle 4s linear infinite;
+  font-weight: 600;
+}
+
+@media (max-width: 1024px) {
+  :root {
+    --space-9: 64px;
+    --space-10: 80px;
+    --space-12: 120px;
+  }
+}
+
+@media (max-width: 768px) {
+  .container { padding: 0 24px; }
+  :root {
+    --space-7: 32px;
+    --space-8: 48px;
+    --space-9: 48px;
+    --space-10: 64px;
+    --space-12: 80px;
+  }
+
+  /* Bottom safe area for mobile nav */
+  footer {
+    padding-bottom: 100px !important;
+  }
+
+  /* Ensure content doesn't hide behind bottom nav */
+  .content-layer {
+    padding-bottom: 72px;
+  }
+
+  /* Fix hero section to display properly on mobile */
+  .display-xl {
+    font-size: clamp(2.2rem, 10vw, 7.5rem) !important;
+  }
+}
